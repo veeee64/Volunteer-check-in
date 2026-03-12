@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Volunteer Check-In</title>
+<!--connects the CSS file to the HTML file so thta it looks unique and stands out-->
+<link rel="stylesheet" href="body.css" media=""screen/>
+</head>
+<body>
+  
+<!--title-->
+<h2>Volunteer Check-In Form</h2>
+
+<!--Spreadsheet like grid with indicators-->
+<form id="volunteerForm">
+  <label for="name">Name:</label>
+  <input type="text" id="name" required>
+
+  <label for="email">Email:</label>
+  <input type="email" id="email" required>
+
+  <label for="years">Years in Service:</label>
+  <input type="number" id="years" min="0" required>
+
+  <button type="submit">Add Volunteer</button>
+</form>
+
+<!--formats the grid -->
+<table id="volunteerTable">
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Years in Service</th>
+      <th>Checked In</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- Volunteers will appear here -->
+  </tbody>
+</table>
+<!--connects the JavaScript file to the HTML file so that the functions can connect the to html assets-->
+<script src="index.js"></script>
+
+</body>
+</html>
